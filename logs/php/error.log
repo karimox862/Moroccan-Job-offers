@@ -1,0 +1,702 @@
+[10-Oct-2025 20:02:25 UTC] PHP Fatal error:  Cannot redeclare EmploiPublicScraper::run_scraper_ajax() in C:\Users\karim\Local Sites\joboffers\app\public\wp-content\plugins\job-scraper\job-scraper.php on line 186
+[10-Oct-2025 20:02:26 UTC] PHP Fatal error:  Cannot redeclare EmploiPublicScraper::run_scraper_ajax() in C:\Users\karim\Local Sites\joboffers\app\public\wp-content\plugins\job-scraper\job-scraper.php on line 186
+[10-Oct-2025 20:03:07 UTC] PHP Fatal error:  Cannot redeclare EmploiPublicScraper::run_scraper_ajax() in C:\Users\karim\Local Sites\joboffers\app\public\wp-content\plugins\job-scraper\job-scraper.php on line 186
+[10-Oct-2025 20:03:07 UTC] PHP Fatal error:  Cannot redeclare EmploiPublicScraper::run_scraper_ajax() in C:\Users\karim\Local Sites\joboffers\app\public\wp-content\plugins\job-scraper\job-scraper.php on line 186
+[10-Oct-2025 20:03:13 UTC] PHP Fatal error:  Cannot redeclare EmploiPublicScraper::run_scraper_ajax() in C:\Users\karim\Local Sites\joboffers\app\public\wp-content\plugins\job-scraper\job-scraper.php on line 186
+[10-Oct-2025 20:03:13 UTC] PHP Fatal error:  Cannot redeclare EmploiPublicScraper::run_scraper_ajax() in C:\Users\karim\Local Sites\joboffers\app\public\wp-content\plugins\job-scraper\job-scraper.php on line 186
+[10-Oct-2025 20:05:28 UTC] === Job Scraper AJAX Started ===
+[10-Oct-2025 20:12:18 UTC] === Job Scraper AJAX Started ===
+[10-Oct-2025 20:12:18 UTC] Fetching: https://www.emploi-public.ma/fr/
+[10-Oct-2025 20:12:19 UTC] Fetched: 124499 bytes
+[10-Oct-2025 20:12:19 UTC] Found 3 jobs with: //div[contains(@class, 'offer')]
+[10-Oct-2025 20:12:19 UTC] Job 0: 
+[10-Oct-2025 20:12:19 UTC] Job 1: 
+[10-Oct-2025 20:12:19 UTC] Job 2: 
+[10-Oct-2025 20:12:19 UTC] ✅ Imported: 0 | Skipped: 0 duplicates | Errors: 3
+[10-Oct-2025 20:13:59 UTC] === Job Scraper AJAX Started ===
+[10-Oct-2025 20:13:59 UTC] Fetching: https://www.emploi-public.ma/fr/
+[10-Oct-2025 20:14:00 UTC] Fetched: 124244 bytes
+[10-Oct-2025 20:14:00 UTC] Found 3 jobs with: //div[contains(@class, 'offer')]
+[10-Oct-2025 20:14:00 UTC] Job 0: 
+[10-Oct-2025 20:14:00 UTC] Job 1: 
+[10-Oct-2025 20:14:00 UTC] Job 2: 
+[10-Oct-2025 20:14:00 UTC] ✅ Imported: 0 | Skipped: 0 duplicates | Errors: 3
+[10-Oct-2025 20:18:46 UTC] Importing job from: https://www.emploi-public.ma/fr/concours/details/c71931d3-9ece-4a11-bc13-242749fa0239
+[10-Oct-2025 20:18:47 UTC] Successfully created job ID: 8
+[10-Oct-2025 20:33:25 UTC] PHP Parse error:  syntax error, unexpected token ";", expecting "function" or "const" in C:\Users\karim\Local Sites\joboffers\app\public\wp-content\plugins\job-scraper\job-scraper.php on line 398
+[10-Oct-2025 20:33:27 UTC] PHP Parse error:  syntax error, unexpected token ";", expecting "function" or "const" in C:\Users\karim\Local Sites\joboffers\app\public\wp-content\plugins\job-scraper\job-scraper.php on line 398
+[10-Oct-2025 20:33:29 UTC] PHP Parse error:  syntax error, unexpected token ";", expecting "function" or "const" in C:\Users\karim\Local Sites\joboffers\app\public\wp-content\plugins\job-scraper\job-scraper.php on line 398
+[10-Oct-2025 20:33:41 UTC] PHP Parse error:  syntax error, unexpected variable "$data", expecting "function" or "const" in C:\Users\karim\Local Sites\joboffers\app\public\wp-content\plugins\job-scraper\job-scraper.php on line 402
+[10-Oct-2025 20:33:41 UTC] PHP Parse error:  syntax error, unexpected variable "$data", expecting "function" or "const" in C:\Users\karim\Local Sites\joboffers\app\public\wp-content\plugins\job-scraper\job-scraper.php on line 402
+[10-Oct-2025 20:33:41 UTC] PHP Parse error:  syntax error, unexpected variable "$data", expecting "function" or "const" in C:\Users\karim\Local Sites\joboffers\app\public\wp-content\plugins\job-scraper\job-scraper.php on line 402
+[10-Oct-2025 20:33:41 UTC] PHP Parse error:  syntax error, unexpected variable "$data", expecting "function" or "const" in C:\Users\karim\Local Sites\joboffers\app\public\wp-content\plugins\job-scraper\job-scraper.php on line 402
+[10-Oct-2025 20:33:42 UTC] PHP Parse error:  syntax error, unexpected variable "$data", expecting "function" or "const" in C:\Users\karim\Local Sites\joboffers\app\public\wp-content\plugins\job-scraper\job-scraper.php on line 402
+[10-Oct-2025 20:33:42 UTC] PHP Parse error:  syntax error, unexpected variable "$data", expecting "function" or "const" in C:\Users\karim\Local Sites\joboffers\app\public\wp-content\plugins\job-scraper\job-scraper.php on line 402
+[10-Oct-2025 20:33:42 UTC] PHP Parse error:  syntax error, unexpected variable "$data", expecting "function" or "const" in C:\Users\karim\Local Sites\joboffers\app\public\wp-content\plugins\job-scraper\job-scraper.php on line 402
+[10-Oct-2025 20:33:42 UTC] PHP Parse error:  syntax error, unexpected variable "$data", expecting "function" or "const" in C:\Users\karim\Local Sites\joboffers\app\public\wp-content\plugins\job-scraper\job-scraper.php on line 402
+[10-Oct-2025 20:33:42 UTC] PHP Parse error:  syntax error, unexpected variable "$data", expecting "function" or "const" in C:\Users\karim\Local Sites\joboffers\app\public\wp-content\plugins\job-scraper\job-scraper.php on line 402
+[10-Oct-2025 20:33:42 UTC] PHP Parse error:  syntax error, unexpected variable "$data", expecting "function" or "const" in C:\Users\karim\Local Sites\joboffers\app\public\wp-content\plugins\job-scraper\job-scraper.php on line 402
+[10-Oct-2025 20:34:02 UTC] PHP Parse error:  syntax error, unexpected variable "$data", expecting "function" or "const" in C:\Users\karim\Local Sites\joboffers\app\public\wp-content\plugins\job-scraper\job-scraper.php on line 402
+[10-Oct-2025 20:34:02 UTC] PHP Parse error:  syntax error, unexpected variable "$data", expecting "function" or "const" in C:\Users\karim\Local Sites\joboffers\app\public\wp-content\plugins\job-scraper\job-scraper.php on line 402
+[10-Oct-2025 20:34:52 UTC] Importing job from: https://www.emploi-public.ma/fr/concours/details/c71931d3-9ece-4a11-bc13-242749fa0239
+[10-Oct-2025 20:35:14 UTC] Importing job from: https://www.emploi-public.ma/fr/concours/details/c71931d3-9ece-4a11-bc13-242749fa0239
+[10-Oct-2025 20:35:15 UTC] PHP Warning:  Undefined array key "contract_type" in C:\Users\karim\Local Sites\joboffers\app\public\wp-content\plugins\job-scraper\job-scraper.php on line 355
+[10-Oct-2025 20:35:15 UTC] PHP Warning:  Undefined array key "salary" in C:\Users\karim\Local Sites\joboffers\app\public\wp-content\plugins\job-scraper\job-scraper.php on line 357
+[10-Oct-2025 20:35:15 UTC] PHP Warning:  Undefined array key "requirements" in C:\Users\karim\Local Sites\joboffers\app\public\wp-content\plugins\job-scraper\job-scraper.php on line 358
+[10-Oct-2025 20:35:15 UTC] Successfully created job ID: 9
+[10-Oct-2025 20:42:10 UTC] Importing job from: https://www.emploi-public.ma/fr/concours/details/c71931d3-9ece-4a11-bc13-242749fa0239
+[10-Oct-2025 20:42:19 UTC] Importing job from: https://www.emploi-public.ma/fr/concours/details/c71931d3-9ece-4a11-bc13-242749fa0239
+[10-Oct-2025 20:42:20 UTC] Successfully created job ID: 10
+[11-Oct-2025 18:24:09 UTC] Importing job from: https://www.emploi-public.ma/#
+[11-Oct-2025 18:24:20 UTC] Importing job from: https://www.emploi-public.ma/#
+[11-Oct-2025 18:24:34 UTC] Successfully created job ID: 11
+[11-Oct-2025 18:24:35 UTC] Importing job from: https://www.emploi-public.ma/#
+[11-Oct-2025 18:32:10 UTC] === Importing job from: https://www.emploi-public.ma/fr/concours/details/c71931d3-9ece-4a11-bc13-242749fa0239
+[11-Oct-2025 18:32:33 UTC] === Importing job from: https://www.emploi-public.ma/fr/concours/details/c71931d3-9ece-4a11-bc13-242749fa0239
+[11-Oct-2025 18:32:34 UTC] Extracted data: Array
+(
+    [title] => Concours de recrutement :
+                                                                                                                                                                                                                                                            Élèves officiers - echelle 10
+    [specialty] => 
+    [grade] => 
+    [positions] => 
+    [recruitment_type] => 
+    [application_method] => 
+    [application_website] => 
+    [concours_code] => 
+    [deadline] => 
+    [exam_date] => 
+    [publication_date] => 
+    [administration] => 
+)
+
+[11-Oct-2025 18:32:34 UTC] ✅ Created job ID: 12
+[11-Oct-2025 18:35:58 UTC] === Importing job from: https://www.emploi-public.ma/fr/concours/details/c71931d3-9ece-4a11-bc13-242749fa0239
+[11-Oct-2025 18:35:59 UTC] === PAGE TEXT CONTENT ===
+[11-Oct-2025 18:35:59 UTC] 
+    
+    
+    
+
+                
+    
+        
+        
+            
+            
+            
+        
+    
+
+    
+    
+        
+            
+                Visual Accessibility Options
+            
+                        
+                        
+                    
+        
+        
+                        
+                            
+                            
+                            
+                            
+                        
+                     Reset All Accessibility
+                    Settings
+            Content adjustements
+            
+                
+                        Text Spacing  
+                    
+                
+                        Bigger Text   
+                    
+                
+                        Line Height  
+                    
+                
+                        Dyslexia Friendly 
+                    
+            
+            Display adjustements
+            
+                
+                        Contrast + 
+                    
+                
+                        Screen Reader
+                    
+                
+                        Highlight Links
+                    
+                
+                        Cursor  
+                    
+                
+                        Hide Images
+                    
+                
+                        Saturation  
+                    
+            
+        
+        
+            
+                Spark Vibe ForNet
+            
+        
+    
+    
+
+    
+
+                        
+        
+            
+            
+                                                    Espace administration
+                                
+                                                                Se connecter
+                        Créer un compte
+                                    
+            
+            
+            
+                                            
+            
+            
+
+    
+        FR
+        
+    
+    
+                     
+[11-Oct-2025 18:35:59 UTC] Title: Concours de recrutement :
+                                                                                                                                                                                                                                                            Élèves officiers - echelle 10
+[11-Oct-2025 18:35:59 UTC] Administration: Services de l'Etat
+                            Collectivités territoriales
+                            Etablissements et Entreprises publiques (found with: //*[contains(text(), 'Administration')]/following-sibling::*[1])
+[11-Oct-2025 18:35:59 UTC] Specialty: - Figurant sur l'avis de concours (found with: //*[contains(text(), 'Spécialité')]/following-sibling::*[1])
+[11-Oct-2025 18:35:59 UTC] Grade: Élèves officiers - echelle 10 (found with: //*[contains(text(), 'Grade')]/following-sibling::*[1])
+[11-Oct-2025 18:35:59 UTC] Positions: Calendrier des concours (found with: //*[contains(text(), 'Postes')]/following-sibling::*[1])
+[11-Oct-2025 18:35:59 UTC] Recruitment Type: Recrutement régulier (found with: //*[contains(text(), 'Type')]/following-sibling::*[1])
+[11-Oct-2025 18:36:00 UTC] Concours Code: C39117/25 (found with: //*[contains(text(), 'Code')]/following-sibling::*[1])
+[11-Oct-2025 18:36:00 UTC] Deadline: Date du concours
+                                24 Novembre 2025 (found with: //*[contains(text(), 'Délai')]/parent::*/following-sibling::*[1])
+[11-Oct-2025 18:36:00 UTC] Exam Date: Mobilité des fonctionnaires (found with: //*[contains(text(), 'Examen')]/following-sibling::*[1])
+[11-Oct-2025 18:36:00 UTC] Application link: http://recrutement.protectioncivile.ma
+[11-Oct-2025 18:36:00 UTC] === EXTRACTED DATA ===
+[11-Oct-2025 18:36:00 UTC] Array
+(
+    [title] => Concours de recrutement :
+                                                                                                                                                                                                                                                            Élèves officiers - echelle 10
+    [administration] => Services de l'Etat
+                            Collectivités territoriales
+                            Etablissements et Entreprises publiques
+    [specialty] => - Figurant sur l'avis de concours
+    [grade] => Élèves officiers - echelle 10
+    [positions] => Calendrier des concours
+    [recruitment_type] => Recrutement régulier
+    [concours_code] => C39117/25
+    [deadline] => Date du concours
+                                24 Novembre 2025
+    [exam_date] => Mobilité des fonctionnaires
+    [application_website] => http://recrutement.protectioncivile.ma
+    [description] => Contacter l'administration organisatrice
+                        
+                            
+                            
+                                Administration organisatrice
+                                Ministère de l’intérieur -Direction Générale de la Protection Civile- 
+                            
+                        
+                        
+                                                                                                                Sujet : Concour
+)
+
+[11-Oct-2025 18:36:00 UTC] Extracted data: Array
+(
+    [title] => Concours de recrutement :
+                                                                                                                                                                                                                                                            Élèves officiers - echelle 10
+    [administration] => Services de l'Etat
+                            Collectivités territoriales
+                            Etablissements et Entreprises publiques
+    [specialty] => - Figurant sur l'avis de concours
+    [grade] => Élèves officiers - echelle 10
+    [positions] => Calendrier des concours
+    [recruitment_type] => Recrutement régulier
+    [concours_code] => C39117/25
+    [deadline] => Date du concours
+                                24 Novembre 2025
+    [exam_date] => Mobilité des fonctionnaires
+    [application_website] => http://recrutement.protectioncivile.ma
+    [description] => Contacter l'administration organisatrice
+                        
+                            
+                            
+                                Administration organisatrice
+                                Ministère de l’intérieur -Direction Générale de la Protection Civile- 
+                            
+                        
+                        
+                                                                                                                Sujet : Concour
+)
+
+[11-Oct-2025 18:36:00 UTC] ✅ Created job ID: 13
+[11-Oct-2025 18:40:22 UTC] === Importing job from: https://www.emploi-public.ma/fr/concours/details/c71931d3-9ece-4a11-bc13-242749fa0239
+[11-Oct-2025 18:40:28 UTC] ✓ Title: Concours de recrutement :
+                                                                                                                                                                                                                                                            Élèves officiers - echelle 10
+[11-Oct-2025 18:40:28 UTC] H3 Label: 'Administration qui recrute' | Value: 'Ministère de l’intérieur -Direction Générale de la Protection Civile-'
+[11-Oct-2025 18:40:28 UTC] H3 Label: 'Délai de dépôt des candidatures' | Value: '24 Octobre 2025 
+                                                                                                    - 23:55'
+[11-Oct-2025 18:40:28 UTC] H3 Label: 'Date du concours' | Value: '24 Novembre 2025'
+[11-Oct-2025 18:40:28 UTC] H3 Label: 'Date de publication' | Value: '10 Octobre 2025'
+[11-Oct-2025 18:40:28 UTC] LI Label: 'Spécialité' | Value: '- Figurant sur l'avis de concours'
+[11-Oct-2025 18:40:28 UTC] LI Label: 'Grade' | Value: 'Élèves officiers - echelle 10'
+[11-Oct-2025 18:40:28 UTC] LI Label: 'Nombre de postes' | Value: '40'
+[11-Oct-2025 18:40:28 UTC] LI Label: 'Type de recrutement' | Value: 'Recrutement régulier'
+[11-Oct-2025 18:40:28 UTC] LI Label: 'Type de dépôt' | Value: 'dépôt en ligne sur le site de l'administration'
+[11-Oct-2025 18:40:28 UTC] LI Label: 'Site de dépôt' | Value: 'http://recrutement.protectioncivile.ma'
+[11-Oct-2025 18:40:28 UTC] LI Label: 'Code du concours' | Value: 'C39117/25'
+[11-Oct-2025 18:40:28 UTC] === FINAL EXTRACTED DATA ===
+[11-Oct-2025 18:40:28 UTC] title: Concours de recrutement : Élèves officiers - echelle 10
+[11-Oct-2025 18:40:28 UTC] administration: Ministère de l’intérieur -Direction Générale de la Protection Civile-
+[11-Oct-2025 18:40:28 UTC] specialty: - Figurant sur l'avis de concours
+[11-Oct-2025 18:40:28 UTC] grade: Élèves officiers - echelle 10
+[11-Oct-2025 18:40:28 UTC] positions: 40
+[11-Oct-2025 18:40:28 UTC] recruitment_type: Recrutement régulier
+[11-Oct-2025 18:40:28 UTC] application_method: dépôt en ligne sur le site de l'administration
+[11-Oct-2025 18:40:28 UTC] application_website: http://recrutement.protectioncivile.ma
+[11-Oct-2025 18:40:28 UTC] concours_code: C39117/25
+[11-Oct-2025 18:40:28 UTC] deadline: 24 Octobre 2025 - 23:55
+[11-Oct-2025 18:40:28 UTC] exam_date: 24 Novembre 2025
+[11-Oct-2025 18:40:28 UTC] publication_date: 10 Octobre 2025
+[11-Oct-2025 18:40:28 UTC] Extracted data: Array
+(
+    [title] => Concours de recrutement : Élèves officiers - echelle 10
+    [administration] => Ministère de l’intérieur -Direction Générale de la Protection Civile-
+    [specialty] => - Figurant sur l'avis de concours
+    [grade] => Élèves officiers - echelle 10
+    [positions] => 40
+    [recruitment_type] => Recrutement régulier
+    [application_method] => dépôt en ligne sur le site de l'administration
+    [application_website] => http://recrutement.protectioncivile.ma
+    [concours_code] => C39117/25
+    [deadline] => 24 Octobre 2025 - 23:55
+    [exam_date] => 24 Novembre 2025
+    [publication_date] => 10 Octobre 2025
+)
+
+[11-Oct-2025 18:40:28 UTC] ✅ Created job ID: 14
+[11-Oct-2025 18:45:05 UTC] === Importing job from: https://www.emploi-public.ma/fr/concours/details/c71931d3-9ece-4a11-bc13-242749fa0239
+[11-Oct-2025 18:45:09 UTC] Extracted data: Array
+(
+    [title] => Concours de recrutement : Élèves officiers - echelle 10
+    [administration] => Ministère de l’intérieur -Direction Générale de la Protection Civile-
+    [specialty] => - Figurant sur l'avis de concours
+    [grade] => Élèves officiers - echelle 10
+    [positions] => 40
+    [recruitment_type] => Recrutement régulier
+    [application_method] => dépôt en ligne sur le site de l'administration
+    [application_website] => http://recrutement.protectioncivile.ma
+    [concours_code] => C39117/25
+    [deadline] => 24 Octobre 2025 - 23:55
+    [exam_date] => 24 Novembre 2025
+    [publication_date] => 10 Octobre 2025
+    [download_link] => https://www.emploi-public.ma/fr/concours/download/arrete/c71931d3-9ece-4a11-bc13-242749fa0239
+    [description_html] => <div class="job-details">
+<h2>Détail de l'annonce</h2>
+<p><strong>Administration qui recrute:</strong><br>Ministère de l’intérieur -Direction Générale de la Protection Civile-</p>
+<p><strong>Délai de dépôt des candidatures:</strong><br>24 Octobre 2025 
+                                                                                                    - 23:55</p>
+<p><strong>Date du concours:</strong><br>24 Novembre 2025</p>
+<p><strong>Date de publication:</strong><br>10 Octobre 2025</p>
+<h2>Description</h2>
+<ul class="job-description-list">
+<li><strong>Spécialité:</strong> - Figurant sur l&#039;avis de concours</li>
+<li><strong>Grade:</strong> Élèves officiers - echelle 10</li>
+<li><strong>Nombre de postes:</strong> 40</li>
+<li><strong>Type de recrutement:</strong> Recrutement régulier</li>
+<li><strong>Type de dépôt:</strong> dépôt en ligne sur le site de l&#039;administration</li>
+<li><strong>Site de dépôt:</strong> <a href="http://recrutement.protectioncivile.ma" target="_blank">http://recrutement.protectioncivile.ma</a></li>
+<li><strong>Code du concours:</strong> C39117/25</li>
+</ul>
+<h2>Téléchargement</h2>
+<p><a href="https://www.emploi-public.ma/fr/concours/download/arrete/c71931d3-9ece-4a11-bc13-242749fa0239" class="download-button" target="_blank" download>📄 Télécharger l'arrêté d'ouverture du concours</a></p>
+</div>
+<style>
+        .job-details { font-family: Arial, sans-serif; line-height: 1.6; }
+        .job-details h2 { color: #2271b1; margin-top: 20px; margin-bottom: 10px; border-bottom: 2px solid #2271b1; padding-bottom: 5px; }
+        .job-details p { margin: 10px 0; }
+        .job-description-list { list-style: none; padding: 0; }
+        .job-description-list li { padding: 8px 0; border-bottom: 1px solid #eee; }
+        .job-description-list li:last-child { border-bottom: none; }
+        .download-button { display: inline-block; padding: 12px 24px; background: #2271b1; color: white; text-decoration: none; border-radius: 4px; margin: 10px 0; }
+        .download-button:hover { background: #135e96; color: white; }
+    </style>
+)
+
+[11-Oct-2025 18:45:09 UTC] ✅ Created job ID: 15
+[11-Oct-2025 18:46:07 UTC] === Importing job from: https://www.emploi-public.ma/fr/concours/details/1263b36d-8e08-40a9-8508-4da83118f4f3
+[11-Oct-2025 18:46:08 UTC] Extracted data: Array
+(
+    [title] => Concours de recrutement : Administrateur 2ème grade - echelle 11
+    [administration] => Ministère de la Santé et de la Protection sociale
+    [specialty] => - administrateur
+    [grade] => Administrateur 2ème grade - echelle 11
+    [positions] => 4
+    [recruitment_type] => Recrutement régulier
+    [application_method] => dépôt en ligne sur le site de l'administration
+    [application_website] => https://drh.sante.gov.ma
+    [concours_code] => C39007/25
+    [deadline] => 20 Octobre 2025 - 16:30
+    [exam_date] => 26 Octobre 2025
+    [publication_date] => 6 Octobre 2025
+    [download_link] => https://www.emploi-public.ma/fr/concours/download/arrete/1263b36d-8e08-40a9-8508-4da83118f4f3
+    [description_html] => <div class="job-details">
+<h2>Détail de l'annonce</h2>
+<p><strong>Administration qui recrute:</strong><br>Ministère de la Santé et de la Protection sociale</p>
+<p><strong>Délai de dépôt des candidatures:</strong><br>20 Octobre 2025 
+                                                                                                    - 16:30</p>
+<p><strong>Date du concours:</strong><br>26 Octobre 2025</p>
+<p><strong>Date de publication:</strong><br>6 Octobre 2025</p>
+<h2>Description</h2>
+<ul class="job-description-list">
+<li><strong>Spécialité:</strong> - administrateur</li>
+<li><strong>Grade:</strong> Administrateur 2ème grade - echelle 11</li>
+<li><strong>Nombre de postes:</strong> 4</li>
+<li><strong>Type de recrutement:</strong> Recrutement régulier</li>
+<li><strong>Type de dépôt:</strong> dépôt en ligne sur le site de l&#039;administration</li>
+<li><strong>Site de dépôt:</strong> <a href="https://drh.sante.gov.ma" target="_blank">https://drh.sante.gov.ma</a></li>
+<li><strong>Code du concours:</strong> C39007/25</li>
+</ul>
+<h2>Téléchargement</h2>
+<p><a href="https://www.emploi-public.ma/fr/concours/download/arrete/1263b36d-8e08-40a9-8508-4da83118f4f3" class="download-button" target="_blank" download>📄 Télécharger l'arrêté d'ouverture du concours</a></p>
+</div>
+<style>
+        .job-details { font-family: Arial, sans-serif; line-height: 1.6; }
+        .job-details h2 { color: #2271b1; margin-top: 20px; margin-bottom: 10px; border-bottom: 2px solid #2271b1; padding-bottom: 5px; }
+        .job-details p { margin: 10px 0; }
+        .job-description-list { list-style: none; padding: 0; }
+        .job-description-list li { padding: 8px 0; border-bottom: 1px solid #eee; }
+        .job-description-list li:last-child { border-bottom: none; }
+        .download-button { display: inline-block; padding: 12px 24px; background: #2271b1; color: white; text-decoration: none; border-radius: 4px; margin: 10px 0; }
+        .download-button:hover { background: #135e96; color: white; }
+    </style>
+)
+
+[11-Oct-2025 18:46:08 UTC] ✅ Created job ID: 16
+[11-Oct-2025 18:57:44 UTC] === Importing job from: https://www.emploi-public.ma/fr/concours/details/c71931d3-9ece-4a11-bc13-242749fa0239
+[11-Oct-2025 18:58:00 UTC] === Importing job from: https://www.emploi-public.ma/fr/concours/details/4588bfb7-844c-41ad-b9e5-b1611fff591a
+[11-Oct-2025 18:58:01 UTC] Extracted data: Array
+(
+    [title] => Concours de recrutement : Adjoint technique 2ème grade
+    [administration] => Ministère de la Santé et de la Protection sociale
+    [specialty] => - adjoint technique
+    [grade] => Adjoint technique 2ème grade
+    [positions] => 7
+    [recruitment_type] => Recrutement régulier
+    [application_method] => dépôt en ligne sur le site de l'administration
+    [application_website] => https://drh.sante.gov.ma
+    [concours_code] => C39006/25
+    [deadline] => 20 Octobre 2025 - 16:30
+    [exam_date] => 26 Octobre 2025
+    [publication_date] => 6 Octobre 2025
+    [download_link] => https://www.emploi-public.ma/fr/concours/download/arrete/4588bfb7-844c-41ad-b9e5-b1611fff591a
+    [description_html] => <div class="job-details">
+<h2>Détail de l'annonce</h2>
+<p><strong>Administration qui recrute:</strong><br>Ministère de la Santé et de la Protection sociale</p>
+<p><strong>Délai de dépôt des candidatures:</strong><br>20 Octobre 2025 
+                                                                                                    - 16:30</p>
+<p><strong>Date du concours:</strong><br>26 Octobre 2025</p>
+<p><strong>Date de publication:</strong><br>6 Octobre 2025</p>
+<h2>Description</h2>
+<ul class="job-description-list">
+<li><strong>Spécialité:</strong> - adjoint technique</li>
+<li><strong>Grade:</strong> Adjoint technique 2ème grade</li>
+<li><strong>Nombre de postes:</strong> 7</li>
+<li><strong>Type de recrutement:</strong> Recrutement régulier</li>
+<li><strong>Type de dépôt:</strong> dépôt en ligne sur le site de l&#039;administration</li>
+<li><strong>Site de dépôt:</strong> <a href="https://drh.sante.gov.ma" target="_blank">https://drh.sante.gov.ma</a></li>
+<li><strong>Code du concours:</strong> C39006/25</li>
+</ul>
+<h2>Téléchargement</h2>
+<p><a href="https://www.emploi-public.ma/fr/concours/download/arrete/4588bfb7-844c-41ad-b9e5-b1611fff591a" class="download-button" target="_blank" download>📄 Télécharger l'arrêté d'ouverture du concours</a></p>
+</div>
+<style>
+        .job-details { font-family: Arial, sans-serif; line-height: 1.6; }
+        .job-details h2 { color: #2271b1; margin-top: 20px; margin-bottom: 10px; border-bottom: 2px solid #2271b1; padding-bottom: 5px; }
+        .job-details p { margin: 10px 0; }
+        .job-description-list { list-style: none; padding: 0; }
+        .job-description-list li { padding: 8px 0; border-bottom: 1px solid #eee; }
+        .job-description-list li:last-child { border-bottom: none; }
+        .download-button { display: inline-block; padding: 12px 24px; background: #2271b1; color: white; text-decoration: none; border-radius: 4px; margin: 10px 0; }
+        .download-button:hover { background: #135e96; color: white; }
+    </style>
+)
+
+[11-Oct-2025 18:58:01 UTC] ✅ Created job ID: 17
+[11-Oct-2025 18:59:49 UTC] === Importing job from: https://www.emploi-public.ma/fr/concours/details/7e741781-645f-4127-a3e4-78b9d08a837e
+[11-Oct-2025 18:59:50 UTC] Extracted data: Array
+(
+    [title] => Concours de recrutement : Technicien de 4ème grade - echelle 8
+    [administration] => Ministère de la Santé et de la Protection sociale
+    [specialty] => - technicien
+    [grade] => Technicien de 4ème grade - echelle 8
+    [positions] => 15
+    [recruitment_type] => Recrutement régulier
+    [application_method] => dépôt en ligne sur le site de l'administration
+    [application_website] => https://drh.sante.gov.ma
+    [concours_code] => C38760/25
+    [deadline] => 13 Octobre 2025 - 16:30
+    [exam_date] => 26 Octobre 2025
+    [publication_date] => 26 Septembre 2025
+    [download_link] => https://www.emploi-public.ma/fr/concours/download/arrete/7e741781-645f-4127-a3e4-78b9d08a837e
+    [description_html] => <div class="job-details">
+<h2>Détail de l'annonce</h2>
+<p><strong>Administration qui recrute:</strong><br>Ministère de la Santé et de la Protection sociale</p>
+<p><strong>Délai de dépôt des candidatures:</strong><br>13 Octobre 2025 
+                                                                                                    - 16:30</p>
+<p><strong>Date du concours:</strong><br>26 Octobre 2025</p>
+<p><strong>Date de publication:</strong><br>26 Septembre 2025</p>
+<h2>Description</h2>
+<ul class="job-description-list">
+<li><strong>Spécialité:</strong> - technicien</li>
+<li><strong>Grade:</strong> Technicien de 4ème grade - echelle 8</li>
+<li><strong>Nombre de postes:</strong> 15</li>
+<li><strong>Type de recrutement:</strong> Recrutement régulier</li>
+<li><strong>Type de dépôt:</strong> dépôt en ligne sur le site de l&#039;administration</li>
+<li><strong>Site de dépôt:</strong> <a href="https://drh.sante.gov.ma" target="_blank">https://drh.sante.gov.ma</a></li>
+<li><strong>Code du concours:</strong> C38760/25</li>
+</ul>
+<h2>Téléchargement</h2>
+<p><a href="https://www.emploi-public.ma/fr/concours/download/arrete/7e741781-645f-4127-a3e4-78b9d08a837e" class="download-button" target="_blank" download>📄 Télécharger l'arrêté d'ouverture du concours</a></p>
+</div>
+<style>
+        .job-details { font-family: Arial, sans-serif; line-height: 1.6; }
+        .job-details h2 { color: #2271b1; margin-top: 20px; margin-bottom: 10px; border-bottom: 2px solid #2271b1; padding-bottom: 5px; }
+        .job-details p { margin: 10px 0; }
+        .job-description-list { list-style: none; padding: 0; }
+        .job-description-list li { padding: 8px 0; border-bottom: 1px solid #eee; }
+        .job-description-list li:last-child { border-bottom: none; }
+        .download-button { display: inline-block; padding: 12px 24px; background: #2271b1; color: white; text-decoration: none; border-radius: 4px; margin: 10px 0; }
+        .download-button:hover { background: #135e96; color: white; }
+    </style>
+)
+
+[11-Oct-2025 18:59:50 UTC] ✅ Created job ID: 18
+[11-Oct-2025 20:10:32 UTC] === Importing job from: https://www.emploi-public.ma/ar/%D8%AA%D9%81%D8%A7%D8%B5%D9%8A%D9%84/%D8%A7%D9%84%D9%85%D8%A8%D8%A7%D8%B1%D9%8A%D8%A7%D8%AA/def4b1e0-9f16-4206-9c7e-0606bc93a612
+[11-Oct-2025 20:10:33 UTC] Extracted data: Array
+(
+    [title] => مباريات التوظيف : متخصص حاصل على ماستر في قانون المنازعات و على إجازة في القانون الخاص أو العام
+    [administration] => 
+    [specialty] => 
+    [grade] => 
+    [positions] => 
+    [recruitment_type] => 
+    [application_method] => 
+    [application_website] => 
+    [concours_code] => 
+    [deadline] => 
+    [exam_date] => 
+    [publication_date] => 
+    [download_link] => 
+    [description_html] => <div class="job-details">
+<h2>Détail de l'annonce</h2>
+<h2>Description</h2>
+<ul class="job-description-list">
+</ul>
+</div>
+<style>
+        .job-details { font-family: Arial, sans-serif; line-height: 1.6; }
+        .job-details h2 { color: #2271b1; margin-top: 20px; margin-bottom: 10px; border-bottom: 2px solid #2271b1; padding-bottom: 5px; }
+        .job-details p { margin: 10px 0; }
+        .job-description-list { list-style: none; padding: 0; }
+        .job-description-list li { padding: 8px 0; border-bottom: 1px solid #eee; }
+        .job-description-list li:last-child { border-bottom: none; }
+        .download-button { display: inline-block; padding: 12px 24px; background: #2271b1; color: white; text-decoration: none; border-radius: 4px; margin: 10px 0; }
+        .download-button:hover { background: #135e96; color: white; }
+    </style>
+)
+
+[11-Oct-2025 20:10:33 UTC] ✅ Created job ID: 33
+[11-Oct-2025 20:12:26 UTC] === Importing job from: https://www.emploi-public.ma/fr/concours/details/27be2d20-d8b6-42d0-803d-f44219d62a51
+[11-Oct-2025 20:12:27 UTC] Extracted data: Array
+(
+    [title] => Concours de recrutement : Technicien Exploitation (H/F) - Rabat
+    [administration] => Société Royale d'Encouragement du Cheval (SOREC)
+    [specialty] => - Gestion, commerce ou économie
+    [grade] => 
+    [positions] => 1
+    [recruitment_type] => Recrutement régulier
+    [application_method] => Dépôt en ligne sur emploi-public
+    [application_website] => 
+    [concours_code] => C38783/25
+    [deadline] => 11 Octobre 2025 - 16:30
+    [exam_date] => 
+    [publication_date] => 26 Septembre 2025
+    [download_link] => https://www.emploi-public.ma/fr/concours/download/arrete/27be2d20-d8b6-42d0-803d-f44219d62a51
+    [description_html] => <div class="job-details">
+<h2>Détail de l'annonce</h2>
+<p><strong>Administration qui recrute:</strong><br>Société Royale d&#039;Encouragement du Cheval (SOREC)</p>
+<p><strong>Délai de dépôt des candidatures:</strong><br>11 Octobre 2025 
+                                                                                                    - 16:30</p>
+<p><strong>Date de publication:</strong><br>26 Septembre 2025</p>
+<h2>Description</h2>
+<ul class="job-description-list">
+<li><strong>Spécialité:</strong> - Gestion, commerce ou économie</li>
+<li><strong>Nombre de postes:</strong> 1</li>
+<li><strong>Type de recrutement:</strong> Recrutement régulier</li>
+<li><strong>Type de dépôt:</strong> Dépôt en ligne sur emploi-public</li>
+<li><strong>Code du concours:</strong> C38783/25</li>
+</ul>
+<h2>Téléchargement</h2>
+<p><a href="https://www.emploi-public.ma/fr/concours/download/arrete/27be2d20-d8b6-42d0-803d-f44219d62a51" class="download-button" target="_blank" download>📄 Télécharger l'arrêté d'ouverture du concours</a></p>
+</div>
+<style>
+        .job-details { font-family: Arial, sans-serif; line-height: 1.6; }
+        .job-details h2 { color: #2271b1; margin-top: 20px; margin-bottom: 10px; border-bottom: 2px solid #2271b1; padding-bottom: 5px; }
+        .job-details p { margin: 10px 0; }
+        .job-description-list { list-style: none; padding: 0; }
+        .job-description-list li { padding: 8px 0; border-bottom: 1px solid #eee; }
+        .job-description-list li:last-child { border-bottom: none; }
+        .download-button { display: inline-block; padding: 12px 24px; background: #2271b1; color: white; text-decoration: none; border-radius: 4px; margin: 10px 0; }
+        .download-button:hover { background: #135e96; color: white; }
+    </style>
+)
+
+[11-Oct-2025 20:12:27 UTC] ✅ Created job ID: 34
+[11-Oct-2025 20:15:19 UTC] === Importing job from: https://www.emploi-public.ma/fr/concours-liste
+[11-Oct-2025 20:15:20 UTC] Extracted data: Array
+(
+    [title] => Concours de recrutement
+    [administration] => 
+    [specialty] => 
+    [grade] => 
+    [positions] => 
+    [recruitment_type] => 
+    [application_method] => 
+    [application_website] => 
+    [concours_code] => 
+    [deadline] => 
+    [exam_date] => 
+    [publication_date] => 
+    [download_link] => 
+    [description_html] => <div class="job-details">
+<h2>Détail de l'annonce</h2>
+<h2>Description</h2>
+<ul class="job-description-list">
+</ul>
+</div>
+<style>
+        .job-details { font-family: Arial, sans-serif; line-height: 1.6; }
+        .job-details h2 { color: #2271b1; margin-top: 20px; margin-bottom: 10px; border-bottom: 2px solid #2271b1; padding-bottom: 5px; }
+        .job-details p { margin: 10px 0; }
+        .job-description-list { list-style: none; padding: 0; }
+        .job-description-list li { padding: 8px 0; border-bottom: 1px solid #eee; }
+        .job-description-list li:last-child { border-bottom: none; }
+        .download-button { display: inline-block; padding: 12px 24px; background: #2271b1; color: white; text-decoration: none; border-radius: 4px; margin: 10px 0; }
+        .download-button:hover { background: #135e96; color: white; }
+    </style>
+)
+
+[11-Oct-2025 20:15:20 UTC] ✅ Created job ID: 35
+[11-Oct-2025 20:25:54 UTC] === Importing job from: https://www.emploi-public.ma/fr/concours/details/d2db2eda-0c22-47fb-a818-17a1918c7715
+[11-Oct-2025 20:25:55 UTC] Extracted data: Array
+(
+    [title] => Concours de recrutement : Architecte 1er grade - echelle 11
+    [administration] => Ministère de la Santé et de la Protection sociale
+    [specialty] => - architecte
+    [grade] => Architecte 1er grade - echelle 11
+    [positions] => 2
+    [recruitment_type] => Recrutement régulier
+    [application_method] => dépôt en ligne sur le site de l'administration
+    [application_website] => https://drh.sante.gov.ma
+    [concours_code] => C38270/25
+    [deadline] => 2 Octobre 2025 - 16:30
+    [exam_date] => 12 Octobre 2025
+    [publication_date] => 11 Septembre 2025
+    [download_link] => https://www.emploi-public.ma/fr/concours/download/arrete/d2db2eda-0c22-47fb-a818-17a1918c7715
+    [description_html] => <div class="job-details">
+<h2>Détail de l'annonce</h2>
+<p><strong>Administration qui recrute:</strong><br>Ministère de la Santé et de la Protection sociale</p>
+<p><strong>Délai de dépôt des candidatures:</strong><br>2 Octobre 2025 
+                                                                                                    - 16:30</p>
+<p><strong>Date du concours:</strong><br>12 Octobre 2025</p>
+<p><strong>Date de publication:</strong><br>11 Septembre 2025</p>
+<h2>Description</h2>
+<ul class="job-description-list">
+<li><strong>Spécialité:</strong> - architecte</li>
+<li><strong>Grade:</strong> Architecte 1er grade - echelle 11</li>
+<li><strong>Nombre de postes:</strong> 2</li>
+<li><strong>Type de recrutement:</strong> Recrutement régulier</li>
+<li><strong>Type de dépôt:</strong> dépôt en ligne sur le site de l&#039;administration</li>
+<li><strong>Site de dépôt:</strong> <a href="https://drh.sante.gov.ma" target="_blank">https://drh.sante.gov.ma</a></li>
+<li><strong>Code du concours:</strong> C38270/25</li>
+</ul>
+<h2>Téléchargement</h2>
+<p><a href="https://www.emploi-public.ma/fr/concours/download/arrete/d2db2eda-0c22-47fb-a818-17a1918c7715" class="download-button" target="_blank" download>📄 Télécharger l'arrêté d'ouverture du concours</a></p>
+</div>
+<style>
+        .job-details { font-family: Arial, sans-serif; line-height: 1.6; }
+        .job-details h2 { color: #2271b1; margin-top: 20px; margin-bottom: 10px; border-bottom: 2px solid #2271b1; padding-bottom: 5px; }
+        .job-details p { margin: 10px 0; }
+        .job-description-list { list-style: none; padding: 0; }
+        .job-description-list li { padding: 8px 0; border-bottom: 1px solid #eee; }
+        .job-description-list li:last-child { border-bottom: none; }
+        .download-button { display: inline-block; padding: 12px 24px; background: #2271b1; color: white; text-decoration: none; border-radius: 4px; margin: 10px 0; }
+        .download-button:hover { background: #135e96; color: white; }
+    </style>
+)
+
+[11-Oct-2025 20:25:55 UTC] ✅ Created job ID: 37
+[14-Oct-2025 11:37:21 UTC] === Importing job from: https://www.emploi-public.ma/fr/concours/details/ffbb75dc-b68c-447a-b6c4-8705d722d27b
+[14-Oct-2025 11:37:22 UTC] Extracted data: Array
+(
+    [title] => Concours de recrutement : Ingénieur Logisticien
+    [administration] => Société Nationale de Radiodiffusion
+    [specialty] => 
+    [grade] => 
+    [positions] => 2
+    [recruitment_type] => Recrutement sous contrat
+    [application_method] => dépôt en ligne sur le site de l'administration
+    [application_website] => https://e-recrutement.snrt.ma/
+    [concours_code] => C39201/25
+    [deadline] => 28 Octobre 2025
+    [exam_date] => 
+    [publication_date] => 14 Octobre 2025
+    [download_link] => https://www.emploi-public.ma/fr/concours/download/arrete/ffbb75dc-b68c-447a-b6c4-8705d722d27b
+    [description_html] => <div class="job-details">
+<h2>Détail de l'annonce</h2>
+<p><strong>Administration qui recrute:</strong><br>Société Nationale de Radiodiffusion</p>
+<p><strong>Délai de dépôt des candidatures:</strong><br>28 Octobre 2025</p>
+<p><strong>Date de publication:</strong><br>14 Octobre 2025</p>
+<h2>Description</h2>
+<ul class="job-description-list">
+<li><strong>Nombre de postes:</strong> 2</li>
+<li><strong>Type de recrutement:</strong> Recrutement sous contrat</li>
+<li><strong>Type de dépôt:</strong> dépôt en ligne sur le site de l&#039;administration</li>
+<li><strong>Site de dépôt:</strong> <a href="https://e-recrutement.snrt.ma/" target="_blank">https://e-recrutement.snrt.ma/</a></li>
+<li><strong>Code du concours:</strong> C39201/25</li>
+</ul>
+<h2>Téléchargement</h2>
+<p><a href="https://www.emploi-public.ma/fr/concours/download/arrete/ffbb75dc-b68c-447a-b6c4-8705d722d27b" class="download-button" target="_blank" download>📄 Télécharger l'arrêté d'ouverture du concours</a></p>
+</div>
+<style>
+        .job-details { font-family: Arial, sans-serif; line-height: 1.6; }
+        .job-details h2 { color: #2271b1; margin-top: 20px; margin-bottom: 10px; border-bottom: 2px solid #2271b1; padding-bottom: 5px; }
+        .job-details p { margin: 10px 0; }
+        .job-description-list { list-style: none; padding: 0; }
+        .job-description-list li { padding: 8px 0; border-bottom: 1px solid #eee; }
+        .job-description-list li:last-child { border-bottom: none; }
+        .download-button { display: inline-block; padding: 12px 24px; background: #2271b1; color: white; text-decoration: none; border-radius: 4px; margin: 10px 0; }
+        .download-button:hover { background: #135e96; color: white; }
+    </style>
+)
+
+[14-Oct-2025 11:37:22 UTC] ✅ Created job ID: 38

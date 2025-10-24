@@ -1,0 +1,31 @@
+/*
+Theme Name: Job Portal Theme
+Theme URI: http://localhost/job-site
+Description: Custom theme for job portal with scraping functionality
+Author: Your Name
+Author URI: http://localhost
+Template: twentytwentyfour
+Version: 1.0.0
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: job-portal
+*/
+
+/* 
+IMPORTANT: Change "Template: twentytwentyfour" to match your parent theme!
+Common parent themes:
+- twentytwentyfour (WordPress default)
+- twentytwentythree
+- astra
+- generatepress
+- oceanwp
+*/
+
+/* Custom styles for job pages */
+body.post-type-archive-jobs {
+    background: #f5f5f5;
+}
+
+body.single-jobs {
+    background: #ffffff;
+}
